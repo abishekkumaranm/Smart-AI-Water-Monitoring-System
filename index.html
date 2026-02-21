@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Water Monitoring Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Particles -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles"></div>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>AI Water</h2>
+        <button onclick="toggleTheme()">🌙 Theme</button>
+        <button onclick="downloadHistory()">Download History</button>
+        <button onclick="downloadReport()">Download Report</button>
+    </aside>
+
+    <main class="dashboard">
+
+        <h1>Smart AI Water Quality Dashboard</h1>
+
+        <div class="top-section">
+
+            <div class="card gauge-card" id="statusCard">
+                <h2 id="status">Waiting...</h2>
+                <div class="circular-gauge">
+                    <svg>
+                        <circle cx="90" cy="90" r="80"></circle>
+                        <circle cx="90" cy="90" r="80" id="gaugeCircle"></circle>
+                    </svg>
+                    <div class="gauge-text" id="riskValue">0%</div>
+                </div>
+                <div id="heatmapBox" class="heatmap">LOW</div>
+            </div>
+
+            <div class="card">
+                <canvas id="tdsChart"></canvas>
+            </div>
+
+        </div>
+
+        <div class="grid">
+
+            <div class="card neon">
+                <h3>TDS</h3>
+                <p id="tds">--</p>
+            </div>
+
+            <div class="card neon">
+                <h3>Turbidity</h3>
+                <p id="turbidity">--</p>
+            </div>
+
+            <div class="card neon">
+                <h3>Temperature</h3>
+                <p id="temperature">--</p>
+            </div>
+
+            <div class="card neon">
+                <h3>pH</h3>
+                <p id="ph">--</p>
+            </div>
+
+        </div>
+
+        <div class="card">
+            <h3>Health Impact</h3>
+            <p id="diseases"></p>
+            <h3>Recommendation</h3>
+            <p id="recommendation"></p>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
