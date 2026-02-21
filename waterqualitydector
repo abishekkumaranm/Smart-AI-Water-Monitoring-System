@@ -1,0 +1,24 @@
+waterqualitydector/
+│
+├── main.py
+├── ai_engine.py
+├── database.py
+├── crud.py
+├── cleanup.py
+├── alerts.py
+├── analytics.py
+├── ml_model.py
+├── schemas.py
+├── models.py
+├── dependencies.py
+├── config.py
+├── requirements.txt
+├── .env (do NOT upload this)
+│
+├── water_frontend/
+│     ├── index.html
+│     ├── style.css
+│     └── script.js
+│
+└── esp32_code/
+      └── esp32_water.ino
